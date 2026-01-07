@@ -36,3 +36,59 @@
     transform: rotate(360deg);
   }
 }
+/* ===== Counter App Styles ===== */
+
+.counter-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #cfd7fa, #764ba2);
+}
+
+/* Count text */
+.count-text {
+  font-size: 36px;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 25px;
+}
+
+/* Button group */
+.btn-group {
+  display: flex;
+  gap: 20px;
+}
+
+/* Common button style */
+.btn {
+  width: 70px;
+  height: 70px;
+  font-size: 30px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  color: white;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+/* Increment */
+.increment {
+  background-color: #22c55e;
+}
+
+/* Decrement */
+.decrement {
+  background-color: #ef4444;
+}
+
+/* Hover effect */
+.btn:hover {
+  transform: scale(1.1);
+}
+
+/* Click effect */
+.btn:active {
+  transform: scale(0.95);
+}
